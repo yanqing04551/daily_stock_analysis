@@ -1,3 +1,4 @@
+# fork note: workflow file touched once to register GitHub Actions on this fork
 name: 每日股票分析
 
 on:
